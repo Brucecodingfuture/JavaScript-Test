@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Science+Gothic:wght@100..900&display=swap");
+nav {
+  justify-content: space-around;
+  display: flex;
+  align-items: center;
+}
+body {
+  background-color: #1f2930;
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+}
+header {
+  position: fixed;
+  left: 0;
+  top: 0;
+  border-radius: 5px;
+  background-color: #1f293a;
+  width: 100%;
+  padding: 10px;
+  height: 5.5rem;
+}
+a {
+  color: rgb(231, 229, 224);
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 40px;
+  position: relative;
+  font-size: 20px;
+}
+a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  transition: 0.5s;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: olivedrab;
+  border-radius: 5px;
+}
+a:hover::after {
+  width: 90%;
+}
+.nav {
+  padding: 30px;
+}
+button {
+  padding: 10px 30px;
+  border: none;
+  outline: none;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  gap: 7px;
+  transition: 0.5s;
+  border-radius: 10px;
+  font-family: "Oswald", sans-serif;
+  cursor: pointer;
+}
+button:hover {
+  background-color: olivedrab;
+  color: white;
+}
+button:hover i {
+  color: white;
+}
+i {
+  color: olivedrab;
+  font-size: 23px;
+}
